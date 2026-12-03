@@ -1,0 +1,10 @@
+Game_name:cd;
+Game_key:12323d7d21cee48;
+Title_img:biaoti.jpg;
+Title_bgm:s_Title.mp3;
+Textbox_theme:imss;
+Default_Language:zh_CN;
+Description:祝你生日快乐o(*￣▽￣*)ブ我承认我弄的是个很挫气的玩意，如果我没猜错还拖延了时间才给你，希望你不要介意（因为介意也没用😜;
+Package_name:cd;
+Cubism_Memory_Reserved_Size_MB:32;
+Game_Logo:;
