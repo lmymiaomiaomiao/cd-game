@@ -1,31 +1,26 @@
 ;初始场景，以及特效演示
 bgm:s_Title.mp3;
 unlockBgm:s_Title.mp3 -name=雲を追いかけて;
-intro:今天，1月21日，是一个伟大的日子
-  |1793年的今天，路易十六被送上了断头台。
-  |1924年的今天，列宁在莫斯科附近过世。
-  |1954年的今天，世界上第一艘核潜艇“鹦鹉螺”号下水。
-  |而2008年的今天（虽说实则并非今天），一个伟大的人物诞生了。
-  -fontSize=medium
-  -backgroundColor=rgba(0, 0, 0, 1)
-  -fontColor=rgba(255, 255, 255, 1)
-  -animation=fadeIn
-  -delayTime=2500;
-changeBg:1106.jpg
-  -duration=10000
-  -enterDuration=10000
+intro:今天，1月21日，是一个伟大的日子|1793年的今天，路易十六被送上了断头台。|1924年的今天，列宁在莫斯科附近过世。|1954年的今天，世界上第一艘核潜艇“鹦鹉螺”号下水。|而2008年的今天（虽说实则并非今天），一个伟大的人物诞生了。 -fontSize=medium -backgroundColor=rgba(255, 255, 255, 1) -fontColor=rgba(0, 0, 0, 1) -animation=fadeIn -delayTime=2500;
+changeBg:beijing-chushi.png
+  -duration=1000000000
+  -enterDuration=1000000000
   -enter=enter-v2
   -ignoreDefault;
 cd:……这是哪里?;
 和标题一模一样呢。;
-changeFigure:lmy漫画风/lmy zhaoshou.png -right -next;
-setAnimation:enter-from-left -target=fig-right -next;
-你的朋友:嗨！ -v1.wav;
+setAnimation:enter-v2 -target=fig-right -next;
+changeFigure:lmy漫画风/lmy zhaoshou.png -next;
+你的朋友:嗨！;
+changeFigureDiff:lmy漫画风/lmy-pingchang.png -next;
 很高兴在这里看见你，亲爱的寿星大人;
+changeFigureDiff:lmy漫画风/lmy-miyanxiao.png -next;
 希望你喜欢这个（作者不知道该如何评价的）世界;
+changeFigureDiff:lmy漫画风/lmy-pingchang.png -next;
 不喜欢也没关系，毕竟这是我的第一个文字游戏小板凳（？;
 以及：我的本人形象大多取材于现实生活;
 比如现在这一身衣服就是我最常穿的一套;
+changeFigureDiff:lmy漫画风/lmy-miyanzhangzuixiao.png -next;
 就拜托你海涵啦~;
 ; 模版修改演示
 miniAvatar:miniavatar.webp;
