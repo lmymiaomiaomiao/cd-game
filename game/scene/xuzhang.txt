@@ -1,0 +1,65 @@
+changeFigure:none;
+changeBg:heibeijing.png;
+intro:序章
+  -fontSize=large
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=revealAnimation
+  -delayTime=1500;
+你的朋友:cd？cd？;
+changeBg:xuzhang/xuzhang-danyou.jpg
+  -transform={"blur":14}
+  -ease=easeInOut
+  -duration=3000
+  -exitDuration=0
+  -ignoreDefault
+  -next;
+怎么了？;
+cd:……什么？;
+setAnimation:blur-out-v2 -target=bg-main -next;
+:随着双眼适应黑暗，眼前的景象渐渐清晰起来;
+你的朋友:没事吧？是有哪里不舒服吗？;
+:随着头脑变得清晰，你恍惚间想起来;
+今天是你的生日！😊;
+而眼前的女性是你的朋友，她来到这里为你庆生;
+cd:没有没有，我刚刚走神了;
+changeBg:xuzhang/xuzhang-weixiao.jpg
+  -duration=0
+  -enterDuration=0
+  -exitDuration=0
+  -ignoreDefault
+  -next;
+你的朋友:那就好那就好~;
+changeBg:xuzhang/xuzhang-xiao.jpg
+  -duration=0
+  -enterDuration=0
+  -ignoreDefault
+  -next;
+正好蜡烛也已经点好啦！;
+changeBg:xuzhang/xuzhang-shiluo.jpg
+  -duration=0
+  -enterDuration=0
+  -exitDuration=0
+  -next;
+虽然■■■■■■■■■;
+changeBg:xuzhang/xuzhang-xiao.jpg
+  -duration=0
+  -enterDuration=0
+  -exitDuration=0
+  -ignoreDefault
+  -next;
+总之，来许个愿吹蜡烛吧~;
+changeBg:xuzhang/xuzhang-xiepo.jpg
+  -duration=0
+  -enterDuration=0
+  -exitDuration=1000
+  -next;
+如果你愿意的话;
+setAnimation:blur-v2 -target=bg-main -next;
+:刚刚她说什么来着？;
+好像没有听清……;
+changeBg:heibeijing.png -next;
+不管了，先许个愿吧o(*￣▽￣*)ブ;
+changeBg:xuzhang/xuzhang-dangao.jpg -next;
+我的愿望是———
+choose:我们一起去奇幻的世界冒险吧:404notfound.txt|我们一起化作一滴雨吧:404notfound.txt|像这样一起度过平凡的一天吧:404notfound.txt;

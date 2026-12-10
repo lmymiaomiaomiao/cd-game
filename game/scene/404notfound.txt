@@ -1,0 +1,15 @@
+setTextbox:hide;
+changeBg:heibeijing.png -ease=easeInOut -duration=5000 -exitDuration=5000 -next;
+wait:10000;
+changeBg:beijing-chushi.png;
+changeFigure:lmy漫画风/lmy-jingya.png -next;
+你的朋友:不er，你咋又回来啦？ -notend;
+setTextbox:on;
+changeFigureDiff:lmy漫画风/lmy2-yihuo.png -next;
+let me see see……;
+changeFigureDiff:lmy漫画风/lmy-weinan.png -next;
+哎呀，私密马赛，后面好像还没做好欸;
+changeFigureDiff:lmy漫画风/lmy-pingchang.png -next;
+要不等做好了再来看看吧？;
+setTextbox:hide;
+changeScene:xuzhang-chongxuan.txt;

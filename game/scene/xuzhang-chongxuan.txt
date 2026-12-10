@@ -1,0 +1,6 @@
+changeFigure:none;
+changeBg:heibeijing.png;
+changeBg:xuzhang/xuzhang-dangao.jpg;
+:我的愿望是——— -notend;
+setTextbox:on;
+choose:我们一起去奇幻的世界冒险吧:404notfound.txt|我们一起化作一滴雨吧:404notfound.txt|像这样一起度过平凡的一天吧:404notfound.txt;
