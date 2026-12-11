@@ -6,6 +6,7 @@ intro:序章
   -fontColor=rgba(255, 255, 255, 1)
   -animation=revealAnimation
   -delayTime=1500;
+setTextbox:on;
 你的朋友:cd？cd？;
 changeBg:xuzhang/xuzhang-danyou.jpg
   -transform={"blur":14}
