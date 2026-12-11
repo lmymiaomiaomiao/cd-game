@@ -9,7 +9,7 @@ intro:序章
 setTextbox:on;
 你的朋友:cd？cd？;
 changeBg:xuzhang/xuzhang-danyou.jpg
-  -transform={"blur":14}
+  -transform={"blur":0}
   -ease=easeInOut
   -duration=3000
   -exitDuration=0
@@ -17,7 +17,6 @@ changeBg:xuzhang/xuzhang-danyou.jpg
   -next;
 怎么了？;
 cd:……什么？;
-setAnimation:blur-out-v2 -target=bg-main -next;
 :随着双眼适应黑暗，眼前的景象渐渐清晰起来;
 你的朋友:没事吧？是有哪里不舒服吗？;
 :随着头脑变得清晰，你恍惚间想起来;
